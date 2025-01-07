@@ -11,11 +11,11 @@ Atenção: Abra o projeto, dentro da raiz do projeto, clique botão direito e cl
 ou abra o powershell ou o prompt de comando e coloca o caminho do seu projeto. Essas linhas de
 códigos só podem ser digitadas dentro da pasta do projeto.
 
-> a. git –version – para confirmar a instalação do git (mostra a versão do git instalado).
-> b. git config --global user.name "Seu Nome" – configuração do nome que será utilizado nos repositórios.
-> c. git config --global user.email seuemail@exemplo.com - configuração do email que será utilizado nos repositórios.
-> d. git init -Para iniciar o repositório git no ambiente local
-> e. git add . -Adicionar arquivos que quer enviar (usa-se o ponto para adicionar todos os arquivos que estão nessa pasta)
-> f. git commit -m “Mensagem de commit inicial” – mostra os arquivos que vão ser enviados
-> g. git remote add origin ‘link do repositório’
-> h. git push -u origin master – envia todos os arquivos para o repositório
+* git –version – para confirmar a instalação do git (mostra a versão do git instalado).
+* git config --global user.name "Seu Nome" – configuração do nome que será utilizado nos repositórios.
+* git config --global user.email seuemail@exemplo.com - configuração do email que será utilizado nos repositórios.
+* git init -Para iniciar o repositório git no ambiente local
+* git add . -Adicionar arquivos que quer enviar (usa-se o ponto para adicionar todos os arquivos que estão nessa pasta)
+* git commit -m “Mensagem de commit inicial” – mostra os arquivos que vão ser enviados
+* git remote add origin ‘link do repositório’
+* git push -u origin master – envia todos os arquivos para o repositório
