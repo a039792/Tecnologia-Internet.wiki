@@ -7,7 +7,7 @@
 * Continue com as configurações padrão até o final da instalação.
 ### 3. Abra o PowerShell ou o Prompt de Comando e digite:
 
-Atenção: Abra o projeto, dentro da raiz do projeto, clique botão direito e clique em “Abrir no Terminal”
+**Atenção:** Abra o projeto, dentro da raiz do projeto, clique botão direito e clique em “Abrir no Terminal”
 ou abra o powershell ou o prompt de comando e coloca o caminho do seu projeto. Essas linhas de
 códigos só podem ser digitadas dentro da pasta do projeto.
 
