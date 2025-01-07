@@ -1,10 +1,10 @@
 ## Enviar um projeto para o GitHub por linha de comando
 ### 1. Ter uma conta no github.com
 ### 2. Baixe o git: Acesse git-scm.com e baixe o instalador para Windows, mac os ou Linux.
-> a. Execute o instalador e siga as etapas.
-> b. Durante a instalação, na parte de editor padrão, pode escolher o editor da sua preferência (como o Visual Studio Code).
-> c. Na etapa "Adjusting your PATH environment", selecione a opção "Git from the command line and also from 3rd-party software".
-> d. Continue com as configurações padrão até o final da instalação.
+* Execute o instalador e siga as etapas.
+* Durante a instalação, na parte de editor padrão, pode escolher o editor da sua preferência (como o Visual Studio Code).
+* Na etapa "Adjusting your PATH environment", selecione a opção "Git from the command line and also from 3rd-party software".
+* Continue com as configurações padrão até o final da instalação.
 ### 3. Abra o PowerShell ou o Prompt de Comando e digite:
 
 Atenção: Abra o projeto, dentro da raiz do projeto, clique botão direito e clique em “Abrir no Terminal”
